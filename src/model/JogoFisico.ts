@@ -6,8 +6,8 @@ export  class JogoFisico extends Jogo {
     private _estoque: number;
 
 
-	constructor(ID: number, nome: string, preco: number, tipo: number,estoque: number) {
-		super(ID, nome, preco,tipo)
+	constructor(id: number, nome: string, preco: number, tipo: number,estoque: number) {
+		super(id, nome, preco,tipo)
         this._estoque = estoque;
 	}
 

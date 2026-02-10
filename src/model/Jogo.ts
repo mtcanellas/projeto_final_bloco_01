@@ -3,14 +3,14 @@ import { Colors } from "../util/Colors";
 
 export abstract class Jogo {
 
-private _ID: number;
+private _id: number;
 private _nome: string;
 private _preco: number;
 private _tipo: number;
 
 
-	constructor(ID: number, nome: string, preco: number, tipo: number) {
-		this._ID = ID;
+	constructor(id: number, nome: string, preco: number, tipo: number) {
+		this._id = id;
 		this._nome = nome;
 		this._preco = preco;
 		this._tipo = tipo;
@@ -18,8 +18,8 @@ private _tipo: number;
 
 
   
-	public get ID(): number {
-		return this._ID;
+	public get id(): number {
+		return this._id;
 	}
 
 
@@ -38,8 +38,8 @@ private _tipo: number;
 	}
 
   
-	public set ID(value: number) {
-		this._ID = value;
+	public set id(value: number) {
+		this._id = value;
 	}
 
    
@@ -74,7 +74,7 @@ public visualizar(): void{
     console.log("\n*****************************************************");
     console.log("                DADOS DO JOGO                          ");
     console.log("*******************************************************");
-    console.log(`ID: ${this._ID}`);
+    console.log(`ID: ${this._id}`);
     console.log(`Nome: ${this._nome}`);
     console.log(`Preço: R$ ${this._preco.toFixed(2)}`);
     console.log(`Tipo: ${tipo}`); 

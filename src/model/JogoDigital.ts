@@ -6,8 +6,8 @@ export class JogoDigital extends Jogo {
 private _codigo : string;
 
 
-	constructor(ID: number, nome: string, preco: number, tipo: number, codigo: string) {
-		 super(ID,nome,preco,tipo);
+	constructor(id: number, nome: string, preco: number, tipo: number, codigo: string) {
+		 super(id,nome,preco,tipo);
         this._codigo = codigo;
 
     }
