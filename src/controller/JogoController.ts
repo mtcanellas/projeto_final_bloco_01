@@ -4,8 +4,8 @@ import { Colors } from "../util/Colors";
 import { formatarMoeda } from "../util/Currency";
 
 export class JogoController implements JogoRepository{
-
-    //simulando um banco de dados com Collection
+   
+ //simulando um banco de dados com Collection
     private listaJogos: Array<Jogo>  = new Array <Jogo>();
     
     public id : number = 0;
@@ -68,8 +68,21 @@ public gerarId(): number{
     return ++this.id;
 }
 
+procurarPorNome(nome: string): void {
+    
+    const buscaPorNome = this.listaJogos.filter(jogo => 
+        jogo.nome.toLowerCase().includes(nome.toLowerCase())
+    );
 
-
+    if (buscaPorNome.length > 0) {
+        
+        console.log(Colors.fg.green, "\n--- Resultados da Busca ---", Colors.reset);
+        buscaPorNome.forEach(jogo => jogo.visualizar());
+    } else {
+        
+        console.log(Colors.fg.red, `\nO jogo com o nome "${nome}" não foi encontrado!`, Colors.reset);
+    }
+}
 
     
 

@@ -8,4 +8,5 @@ export interface JogoRepository{
     cadastrar(jogo: Jogo): void;
     atualizar(jogo: Jogo): void;
     deletar(id: number): void;
+    procurarPorNome(nome: string): void;
 }

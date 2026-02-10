@@ -28,6 +28,7 @@ export function main() {
             console.log("            3 - Cadastrar Jogo                       ");
             console.log("            4 - Atualizar Jogos                      ");
             console.log("            5 - Deletar Jogo                         ");
+            console.log("            6 - Buscar por Nome                      ");
             console.log("            0 - Sair                                 ");
             console.log("                                                     ");
             console.log("*****************************************************");
@@ -82,6 +83,13 @@ export function main() {
 
                 keyPress()
                 break;
+
+            case 6: 
+            console.log(Colors.fg.blackstrong, "\n\nBuscar por Nome\n\n", Colors.reset);
+            
+            consultarPorNome();
+            keyPress()
+            break;
         }
     }
 
@@ -242,7 +250,16 @@ export function main() {
 }
    
 
+function consultarPorNome(): void {
+    
+    console.log("\nDigite o nome do jogo: ");
+    
+    
+    const nome = Input.question("");
 
+    
+    jogos.procurarPorNome(nome);
+}
 
 
 
